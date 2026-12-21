@@ -183,12 +183,11 @@ Follow these steps to set up the project locally from scratch.
 
 ### Running the Full Application
 
-The application requires **two terminals** — one for the backend API and one for the frontend React app.
+The application requires **two terminals** — one for the backend API and one for the frontend React app. Run the commands below from the **project root** (the `spam-message-collector` folder).
 
 **Terminal 1 — Backend (FastAPI):**
 
 ```bash
-cd spam-message-collector
 source .venv/bin/activate
 uvicorn backend.main:app --reload --port 8000
 ```
@@ -198,7 +197,7 @@ uvicorn backend.main:app --reload --port 8000
 **Terminal 2 — Frontend (React):**
 
 ```bash
-cd spam-message-collector/frontend
+cd frontend
 npm run dev
 ```
 
